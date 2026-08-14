@@ -1,0 +1,18 @@
+﻿=== pip list ===
+Package Version
+------- -------
+pip     26.2.1
+=== import test ===
+python.exe : Traceback (most recent call last):
+所在位置 行:444 字符: 1
++ & $venvPy -c "import pandas,numpy,polars,sklearn,duckdb,matplotlib,pl ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last) 
+   ::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<string>", line 1, in <module>
+    import pandas,numpy,polars,sklearn,duckdb,matplotlib,plotly; print('ENV OK 
+pandas',pandas.__version__,'sklearn',sklearn.__version__)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'pandas'

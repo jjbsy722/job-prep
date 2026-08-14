@@ -1,0 +1,21 @@
+# 虚拟环境
+.venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 日志文件
+*.log
+
+# 私人工作区数据（记忆文件等，不要上传）
+.workbuddy/
+
+# 图片
+*.jpg
+*.jpeg
+*.png
+
+# 临时文件
+*.tmp
+.DS_Store

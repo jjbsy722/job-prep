@@ -1,0 +1,11 @@
+pandas
+numpy
+polars
+matplotlib
+plotly
+seaborn
+scikit-learn
+scipy
+duckdb
+jupyter
+ipykernel
